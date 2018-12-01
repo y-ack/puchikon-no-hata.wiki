@@ -1,0 +1,10 @@
+* Table of Contents
+
+ - [[https://github.com/y-ack/puchikon-no-hata/wiki/][uwu]]
+ - e
+
+#+BEGIN_SRC basic
+ACLS
+PRINT "hello"
+A = ASIN(-1)
+#+END_SRC
