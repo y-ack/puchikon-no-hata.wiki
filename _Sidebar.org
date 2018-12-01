@@ -1,3 +1,14 @@
-* [[https://github.com/y-ack/puchikon-no-hata/wiki/Table-of-Contents][Table of Contents]]
-* MATH
-  - [[https://github.com/y-ack/puchikon-no-hata/wiki/ASIN][ASIN()]] 
+
+
++ [[https://github.com/y-ack/puchikon-no-hata/wiki/Table-of-Contents][Table of Contents]]
+#+HTML: <input type="checkbox" name="MATH-fold">fold MATH tag</input>
+
++ [X] MATH
+  - [[https://github.com/y-ack/puchikon-no-hata/wiki/ASIN][ASIN()]]
+  - [[https://github.com/y-ack/puchikon-no-hata/wiki/ACOS][ACOS()]] 
+
+#+BEGIN_EXPORT html
+<input type="checkbox" name="checktest">f?</input>
+<b>bold</b>
+<marquee>aaa</marquee>
+#+END_EXPORT
